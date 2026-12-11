@@ -6,7 +6,9 @@ I'm also a keen runner and tennis enthusiast, with a particular interest in spor
 
 ## RunWx
 
-I built [RunWx](https://github.com/mifuha/runwx) to explore how race pace varies with the weather. It brings together race results and historical weather data across five courses and 61 editions, using Python, dbt, BigQuery and FastAPI.
+I built [RunWx](https://github.com/mifuha/runwx) to explore how race pace varies with the weather. It's an end-to-end data pipeline running on Google Cloud, combining race results and historical weather data across five courses and 61 editions.
+
+The pipeline uses Python, dbt and BigQuery, with FastAPI serving the results. Much of the work involves validating source data, preventing duplicate loads and independently checking the numbers behind the charts.
 
 One interesting finding from the [Berlin Marathon analysis](https://runwx-api-f6n35ol7sa-ew.a.run.app/case-studies/berlin) is that warmer race days tended to have slower median paces. Even with over half a million results, there are only 16 race days to compare.
 
